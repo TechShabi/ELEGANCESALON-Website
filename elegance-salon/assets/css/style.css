@@ -1,0 +1,489 @@
+/* =============================
+   ELEGANCE SALON – BRAND THEME
+============================= */
+
+:root{
+  --black:#111111;
+  --gold:#C9A24D;
+  --light:#F6F6F6;
+  --text:#1C1C1C;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(255,255,255,0.60); /* reduced */
+  backdrop-filter: blur(2px);
+  z-index: -1;
+}
+
+body{
+  font-family: 'Poppins', sans-serif;
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+  background: 
+    linear-gradient( rgba(255, 255, 255, 0.60), rgba(255, 255, 255, 0.60) ), /* light overlay */
+    url("../images/salon-pattern1.png");
+  background-size: cover; /* Ensures the image is well-fitted */
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  background-position: center; /* Adjusts image position */
+}
+
+::-webkit-scrollbar{
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track{
+  background-color: transparent;
+}
+
+::-webkit-scrollbar-thumb{
+  background-color: var(--black);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+  background-color: var(--gold);
+}
+
+/* =============================
+   HEADINGS & TEXT
+============================= */
+
+h1,h2,h3,h4,h5{
+  font-family:'Playfair Display',serif;
+  letter-spacing:.5px;
+}
+
+h2{
+    letter-spacing: 1px;
+}
+
+.lead{
+  font-weight:300;
+}
+
+.text-gold{
+  color:var(--gold);
+}
+
+.text-primary-brand{
+  color:var(--black)
+}
+
+/* =============================
+   NAVBAR
+============================= */
+
+.navbar{
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.85) !important;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-brand{
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  font-size: 1.6rem;
+  color: var(--black);
+}
+
+.navbar-brand span {
+  color: var(--gold);
+}
+
+.nav-link{
+  font-weight:500;
+  color:#555!important;
+  position:relative;
+}
+
+.nav-link.active,
+.nav-link:hover{
+  color:var(--black)!important;
+}
+
+.nav-link.active::after{
+  content:'';
+  width:100%;
+  height:2px;
+  background:var(--gold);
+  position:absolute;
+  bottom:0;
+  left:0;
+}
+
+.dropdown-menu{
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.85) !important;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.dropdown .dropdown-item{
+  color:#444;
+  padding:.40rem .50rem;
+  border-radius:6px;
+  font-weight:500;
+}
+
+.dropdown .dropdown-item i{
+  opacity:.75;
+}
+
+.dropdown .dropdown-item:hover{
+  background:rgba(201,162,77,.12);
+  color:var(--black);
+}
+
+.dropdown .dropdown-item.active{
+  background:rgba(201,162,77,.18);
+  color:var(--black);
+  font-weight:600;
+}
+
+.dropdown .dropdown-item.active{
+  opacity:1;
+}
+/* =============================
+   BUTTONS
+============================= */
+
+.btn-primary-brand {
+  background-color: var(--black);
+  color: #fff;
+  border: none;
+}
+
+.btn-primary-brand:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+
+.btn-gold-outline {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+}
+
+.btn-gold-outline:hover {
+  background-color: var(--gold);
+  color: #fff;
+}
+
+.btn-neutral {
+  background-color: var(--light);
+  color: var(--text);
+  border: 1px solid #ddd;
+}
+
+.btn-neutral:hover {
+  background-color: #eee;
+}
+
+/* =============================
+   HERO SECTION
+============================= */
+
+.hero-overlay {
+  background: linear-gradient(
+      rgba(0,0,0,0.6),   /* top darker */
+      rgba(0,0,0,0.3),   /* middle slightly lighter */
+      rgba(0,0,0,0.6)    /* bottom darker */
+    );
+  position: absolute;
+  inset: 0;
+  z-index: 1;  /* text z-index higher */
+}
+
+/* HERO TEXT */
+.hero-text {
+  z-index: 2;
+}
+
+/* Carousel image height */
+.carousel-item img {
+  height: 100vh;
+  object-fit: cover;
+}
+
+/* =============================
+   SECTIONS
+============================= */
+
+section{
+  position:relative;
+}
+
+/* =============================
+   CARDS (GLOBAL)
+============================= */
+
+.card {
+  background: rgba(255, 255, 255, 0.15);   /* Transparent white */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);     /* Safari support */
+  border-radius: 18px;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+}
+
+
+/* =============================
+   WHY CHOOSE US
+============================= */
+
+.why-card {
+  border-radius: 14px;
+}
+
+.why-card i{
+  font-size:2.4rem;
+  color:var(--gold);
+}
+
+.why-card:hover {
+  transform: translateY(-6px);
+}
+
+/* =============================
+   TESTIMONIAL
+============================= */
+
+.testimonial-card{
+  background: rgba(255, 255, 255, 0.15);   /* Transparent white */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);     /* Safari support */
+  border-radius: 18px;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.testimonial-card:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 25px 60px rgba(0,0,0,.1);
+}
+
+.testimonial-img{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  object-fit:cover;
+}
+
+/* =============================
+   SERVICES
+============================= */
+
+/* ===== SERVICE IMAGE FIX ===== */
+.service-img-wrapper {
+  position: relative;   /* 👈 VERY IMPORTANT */
+  height: 260px;
+  overflow: hidden;
+  border-radius: 12px 0 0 12px;
+}
+
+.service-img-wrapper::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0,0,0,0.25), transparent);
+  pointer-events: none;   /* 👈 MAGIC FIX */
+  border-radius: 12px 0 0 12px;
+}
+
+.service-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* 👈 magic */
+  transition: transform 0.5s ease;
+}
+
+.services-card:hover .service-img {
+  transform: scale(1.05);
+}
+
+/* ===== CARD MODERN LOOK ===== */
+.services-card {
+  border-radius: 16px;
+  transition: all 0.3s ease;
+}
+
+.services-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+}
+
+/* ===== BUTTON SPACING ===== */
+.card-body .btn {
+  margin-right: 8px;
+}
+
+/* ===== STYLIST IMAGE FIX ===== */
+.stylist-img {
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #f1f1f1;
+}
+
+/* ===== STYLIST CARD HOVER ===== */
+.stylist-card {
+  border-radius: 14px;
+  transition: 0.3s ease;
+}
+
+.stylist-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+.service-card {
+  padding:10px;
+}
+
+.service-card img {
+  object-fit: cover;
+  border: none;
+  height: 100%;
+}
+
+.stylist-card img {
+  object-fit: cover;
+}
+
+.toggle-stylists {
+  margin-top: 10px;
+}
+
+.service-card:hover {
+  transform: translateY(-3px);
+}
+
+/* ===== HERO STRIP ===== */
+.services-hero-strip {
+    position: relative;
+    background: url('../images/services/hero.jpg') center/cover no-repeat;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.services-hero-strip .overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.65);
+}
+
+.services-hero-strip h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 42px;   /* pehle 52 tha */
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  line-height: 1.2;
+}
+
+.services-hero-strip p {
+  font-size: 17px;
+  opacity: 0.85;
+}
+
+.services-card h4 {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.services-card .btn {
+  margin-top: 10px;
+}
+
+.hero-divider {
+  width: 90px;
+  height: 3px;
+  background: linear-gradient(to right, #c8a45d, #f0d78c);
+  border-radius: 10px;
+}
+
+
+/* ===== SCROLL ANIMATION ===== */
+.scroll-animate {
+    opacity: 0;
+    transform: translateX(60px);
+    transition: all 0.8s cubic-bezier(0.22,1,0.36,1);
+}
+
+.scroll-animate.from-left {
+    transform: translateX(-60px);
+}
+
+.scroll-animate.show {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+/* =============================
+   FORMS
+============================= */
+
+.form-control,
+.form-select{
+  border-radius:10px;
+  border:1px solid #ddd;
+}
+
+.form-control:focus,
+.form-select:focus{
+  border-color:var(--gold);
+  box-shadow:0 0 0 .15rem rgba(201,162,77,.25);
+}
+
+/* =============================
+   FOOTER
+============================= */
+
+footer{
+  background:var(--black)!important;
+}
+
+footer a:hover{
+  color:var(--gold)!important;
+}
+
+.bg-primary-brand{
+  background-color:var(--black);
+}
+
+/* =============================
+   LOGIN PAGE
+============================= */
+
+.login .card{
+  border-radius:18px;
+}
+
+ 
+
+

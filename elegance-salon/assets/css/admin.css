@@ -1,0 +1,234 @@
+/* ================================
+   BRAND VARIABLES
+================================ */
+:root{
+  --black:#111111;
+  --gold:#C9A24D;
+  --light:#F6F6F6;
+  --text:#1C1C1C;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ================================
+   GLOBAL ADMIN RESET
+================================ */
+body{
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+  background: rgba(255,255,255,0.55); /* reduced */
+  backdrop-filter: blur(2px);
+  z-index: -1;
+}
+
+::-webkit-scrollbar{
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track{
+  background-color: transparent;
+}
+
+::-webkit-scrollbar-thumb{
+  background-color: var(--black);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover{
+  background-color: var(--gold);
+}
+
+/* =============================
+   BUTTONS
+============================= */
+
+.btn-primary-brand {
+  background-color: var(--black);
+  color: #fff;
+  border: none;
+}
+
+.btn-primary-brand:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+
+.btn-gold-outline {
+  background: transparent;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+}
+
+.btn-gold-outline:hover {
+  background-color: var(--gold);
+  color: #fff;
+}
+
+.btn-neutral {
+  background-color: var(--light);
+  color: var(--text);
+  border: 1px solid #ddd;
+}
+
+.btn-neutral:hover {
+  background-color: #eee;
+}
+
+/* ================================
+   TOPBAR
+================================ */
+.topbar-admin{
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.85) !important;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.topbar-admin h5{
+  font-weight:600;
+  letter-spacing:.3px;
+}
+
+.topbar-admin .dropdown-toggle::after{
+  display:none;
+}
+
+.dropdown h6{
+  color: #444;
+}
+
+.dropdown-menu{
+  backdrop-filter: blur(8px);
+  background: rgba(255, 255, 255, 0.85) !important;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.dropdown .dropdown-item{
+  color:#444;
+  padding:.40rem .50rem;
+  border-radius:6px;
+  font-weight:500;
+}
+
+.dropdown .dropdown-item i{
+  opacity:.75;
+}
+
+.dropdown .dropdown-item:hover{
+  background:rgba(201,162,77,.12);
+  color:var(--black);
+}
+
+.dropdown .dropdown-item.active{
+  background:rgba(201,162,77,.18);
+  color:var(--black);
+  font-weight:600;
+}
+
+.dropdown .dropdown-item.active{
+  opacity:1;
+}
+
+/* ================================
+   SIDEBAR
+================================ */
+.admin-sidebar{
+  width:260px;
+  min-height:100vh;
+  background: rgba(255, 255, 255, 0.15);   /* Transparent white */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);     /* Safari support */
+  border-radius: 18px;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.sidebar-brand h4{
+  font-family:'Playfair Display', serif;
+  letter-spacing:2px;
+}
+
+.sidebar-muted{
+  font-size:.75rem;
+  letter-spacing:1px;
+  text-transform:uppercase;
+  color:#888;
+}
+
+/* NAV LINKS */
+.admin-sidebar .nav-link{
+  color:#444;
+  padding:.65rem .75rem;
+  border-radius:6px;
+  font-weight:500;
+}
+
+.admin-sidebar .nav-link i{
+  opacity:.75;
+}
+
+.admin-sidebar .nav-link:hover{
+  background:rgba(201,162,77,.12);
+  color:var(--black);
+}
+
+.admin-sidebar .nav-link.active{
+  background:rgba(201,162,77,.18);
+  color:var(--black);
+  font-weight:600;
+}
+
+.admin-sidebar .nav-link.active i{
+  opacity:1;
+}
+
+/* =============================
+   CARDS (GLOBAL)
+============================= */
+
+.card{
+  background: rgba(255, 255, 255, 0.15);   /* Transparent white */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);     /* Safari support */
+  border-radius: 18px;
+
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.card:hover{
+  transform: translateY(-8px);
+  box-shadow: 0 25px 60px rgba(0,0,0,.1);
+}
+
+/* =============================
+   FORMS
+============================= */
+
+.form-control,
+.form-select{
+  border-radius:10px;
+  border:1px solid #ddd;
+}
+
+.form-control:focus,
+.form-select:focus{
+  border-color:var(--gold);
+  box-shadow:0 0 0 .15rem rgba(201,162,77,.25);
+}
+
+input[type="file"] {
+  background-color: #f8f9fa;
+  border: 1px dashed #ccc;
+  padding: 10px;
+}
+
+/* FOOTER
+
